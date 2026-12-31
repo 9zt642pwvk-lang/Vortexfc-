@@ -437,3 +437,95 @@
 
 </body>
 </html>
+/* VORTEX FC SIDEBAR */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 230px;
+  height: 100vh;
+  background: #090e0b;
+  border-right: 1px solid #263129;
+  padding: 28px 18px;
+  z-index: 100;
+  overflow-y: auto;
+}
+
+.sidebar-logo {
+  color: white;
+  font-size: 23px;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+
+.sidebar-logo span {
+  color: #b7ff35;
+}
+
+.sidebar-label {
+  color: #68736b;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin: 25px 0 12px;
+}
+
+.sidebar a {
+  display: block;
+  color: #aeb8b0;
+  text-decoration: none;
+  padding: 13px 12px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: .2s;
+}
+
+.sidebar a:hover {
+  background: #19251b;
+  color: #b7ff35;
+}
+
+body {
+  padding-left: 230px;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 180px;
+    padding: 20px 10px;
+  }
+
+  body {
+    padding-left: 180px;
+  }
+}
+<aside class="sidebar">
+
+  <div class="sidebar-logo">
+    VORTEX<span> FC.</span>
+  </div>
+
+  <div class="sidebar-label">MAIN MENU</div>
+
+  <a href="#home">⌂ Home</a>
+  <a href="#standings">▤ League</a>
+  <a href="#matches">⚽ Matches</a>
+  <a href="#news">▣ News</a>
+
+  <div class="sidebar-label">FOOTBALL</div>
+
+  <a href="#standings">♛ Clubs</a>
+  <a href="#standings">♙ Players</a>
+  <a href="#matches">◈ Competitions</a>
+  <a href="#standings">⇄ Transfer Market</a>
+  <a href="#standings">♢ Auctions</a>
+
+  <div class="sidebar-label">ACCOUNT</div>
+
+  <a href="#account">✉ Messages</a>
+  <a href="#account">⚙ Settings</a>
+
+</aside>
+
+
